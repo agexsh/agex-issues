@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest something new for agex, or a change to something it does.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. Please search [existing issues](https://github.com/agexsh/agex-issues/issues?q=is%3Aissue) first; if someone has asked for it already, add a 👍 there.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The problem or workflow this is for.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like agex to do?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: How do you work around it today?
+    validations:
+      required: false

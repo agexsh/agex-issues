@@ -1,0 +1,65 @@
+name: Bug report
+description: Something in agex doesn't work the way it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please search [existing issues](https://github.com/agexsh/agex-issues/issues?q=is%3Aissue) first, and check the [changelog](https://agex.sh/changelog) in case it's fixed in a newer release.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we make it happen again?
+      placeholder: |
+        1. Open a project
+        2. Start a new agent
+        3. ...
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: agex version
+      description: Run `agex version` in a terminal.
+      placeholder: v1.2.3
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: macOS 15.2
+    validations:
+      required: true
+  - type: dropdown
+    id: chip
+    attributes:
+      label: Mac
+      options:
+        - Apple silicon
+        - Intel
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent involved (if any)
+      description: Which agent CLI and version, if the bug involves one.
+      placeholder: Claude Code 2.1.0
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, logs or anything else
+      description: Drag images or files here. Leave out anything private, like API keys or project code.
+    validations:
+      required: false

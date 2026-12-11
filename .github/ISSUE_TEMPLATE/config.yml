@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Docs
+    url: https://agex.sh/docs
+    about: How agex works, its settings, shortcuts and command line.
+  - name: Changelog
+    url: https://agex.sh/changelog
+    about: What changed in each release. Your bug may already be fixed.
